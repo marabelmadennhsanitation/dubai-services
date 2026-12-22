@@ -1,0 +1,61 @@
+# خدمات مأرب المدينة في دبي
+
+دليل لخدمات الصرف الصحي ومكافحة الحشرات والآفات في دبي. المقالات والتفاصيل على الموقع الرسمي؛ تُؤكد الخدمة والموعد بعد مراجعة المنطقة ونوع العقار والحالة.
+
+## الخدمات الرئيسية
+
+- [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/dubai-drainage-services/)
+- [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-dubai/)
+
+## خدمات الصرف الصحي الفرعية
+
+- [تسليك المجاري](https://maribsanitation.wordpress.com/drain-unblocking-dubai/)
+- [تنظيف البالوعات](https://maribsanitation.wordpress.com/dubai-drain-cleaning/)
+- [شفط البيارات](https://maribsanitation.wordpress.com/dubai-sewage-suction-service/)
+- [روائح المجاري](https://maribsanitation.wordpress.com/dubai-sewer-odor-treatment-service/)
+- [فحص بالكاميرا](https://maribsanitation.wordpress.com/dubai-drain-camera-inspection-service/)
+
+## خدمات مكافحة الآفات الفرعية
+
+- [الصراصير](https://maribsanitation.wordpress.com/cockroach-control-dubai/)
+- [الصرصور الألماني](https://maribsanitation.wordpress.com/german-cockroach-control-dubai/)
+- [النمل الأبيض](https://maribsanitation.wordpress.com/termite-control-dubai/)
+- [بق الفراش](https://maribsanitation.wordpress.com/bed-bug-control-dubai/)
+- [القوارض](https://maribsanitation.wordpress.com/rodent-control-dubai/)
+- [إبعاد الحمام والطيور](https://maribsanitation.wordpress.com/pigeon-bird-control-dubai/)
+- [النمل](https://maribsanitation.wordpress.com/ant-control-dubai/)
+- [الوقاية من الزواحف](https://maribsanitation.wordpress.com/reptile-control-dubai/)
+
+## مقالات وأدلة الدعم
+
+- [رجوع مياه الصرف: شبكة العقار أم العامة؟](https://maribsanitation.wordpress.com/2026/11/02/private-property-drain-vs-public-sewer-backflow-reporting-uae-guide/)
+- [الفرق بين مصيدة الدهون وتنظيف الخط](https://maribsanitation.wordpress.com/2026/10/30/grease-trap-vs-drain-cleaning/)
+- [متى يفيد الفحص بالكاميرا؟](https://maribsanitation.wordpress.com/2026/10/30/when-cctv-drain-inspection-needed/)
+- [قائمة فحص صراصير المطبخ](https://maribsanitation.wordpress.com/2026/11/28/cockroach-inspection-kitchen-checklist/)
+
+## دليل المناطق
+
+- [مناطق خدمة الصرف الصحي](https://maribsanitation.wordpress.com/dubai-service-areas/)
+- [مناطق مكافحة الآفات](https://maribsanitation.wordpress.com/pest-control-dubai-areas/)
+
+### صفحات الصرف الصحي حسب المنطقة
+
+[دبي مارينا](https://maribsanitation.wordpress.com/dubai-dubai-marina-drainage/) · [قرية جميرا الدائرية](https://maribsanitation.wordpress.com/dubai-jvc-drainage/) · [واحة دبي للسيليكون](https://maribsanitation.wordpress.com/dubai-dubai-silicon-oasis-drainage/) · [ديرة](https://maribsanitation.wordpress.com/dubai-deira-drainage/) · [بر دبي](https://maribsanitation.wordpress.com/dubai-bur-dubai-drainage/) · [القصيص](https://maribsanitation.wordpress.com/dubai-al-qusais-drainage/) · [السطوة](https://maribsanitation.wordpress.com/dubai-al-satwa-drainage/) · [البرشاء](https://maribsanitation.wordpress.com/dubai-al-barsha-drainage/) · [مردف](https://maribsanitation.wordpress.com/dubai-mirdif-drainage/) · [جميرا](https://maribsanitation.wordpress.com/dubai-jumeirah-drainage/) · [نخلة جميرا](https://maribsanitation.wordpress.com/dubai-palm-jumeirah-drainage/) · [دبي هيلز](https://maribsanitation.wordpress.com/dubai-dubai-hills-drainage/) · [الفرجان](https://maribsanitation.wordpress.com/dubai-al-furjan-drainage/) · [المرابع العربية](https://maribsanitation.wordpress.com/dubai-arabian-ranches-drainage/) · [جميرا بارك](https://maribsanitation.wordpress.com/dubai-jumeirah-park-drainage/) · [الخوانيج](https://maribsanitation.wordpress.com/dubai-al-khawaneej-drainage/)
+
+### صفحات مكافحة الآفات حسب المنطقة
+
+- [النمل الأبيض في القصيص](https://maribsanitation.wordpress.com/termite-control-dubai-areas/termite-control-al-qusais-dubai/)
+- [النمل الأبيض في مردف](https://maribsanitation.wordpress.com/termite-control-dubai-areas/termite-control-mirdif-dubai/)
+- [النمل الأبيض في البرشاء](https://maribsanitation.wordpress.com/termite-control-dubai-areas/termite-control-al-barsha-dubai/)
+- [النمل الأبيض في جميرا](https://maribsanitation.wordpress.com/termite-control-dubai-areas/termite-control-jumeirah-dubai/)
+- [القوارض في مردف](https://maribsanitation.wordpress.com/rodent-control-mirdif-dubai/)
+- [القوارض في دبي مارينا](https://maribsanitation.wordpress.com/rodent-control-dubai-marina-dubai/)
+- [القوارض في القوز](https://maribsanitation.wordpress.com/rodent-control-al-quoz-dubai/)
+
+## تواصل وطلب خدمة
+
+- [نموذج طلب الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) · [نموذج مكافحة الحشرات](https://maribsanitation.wordpress.com/اتصل-بنا/#pest-request)
+- [واتساب مأرب المدينة](https://wa.me/971526480547) · الاتصال: **052 648 0547**
+- [موقع مأرب المدينة](https://maribsanitation.wordpress.com/) · [ملف المؤسسة على GitHub](https://github.com/marabelmadennhsanitation/)
+
+اذكر الإمارة والحي ونوع المشكلة عند الطلب. لا تنشر رقمك أو عنوان العقار في قضايا GitHub؛ استخدم نموذج التواصل أو واتساب. تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
