@@ -1,3 +1,7 @@
+<img src="https://maribsanitation.wordpress.com/wp-content/uploads/2026/10/marib-sewer-inspection.webp" width="440" alt="صورة توضيحية: معدات فحص خطوط الصرف بالكاميرا" />
+
+*صورة توضيحية وليست توثيقًا لزيارة عميل.* [فحص خطوط الصرف بالكاميرا](https://maribsanitation.wordpress.com/dubai-drain-camera-inspection-service/)
+
 # خدمات مأرب المدينة في دبي
 
 دليل لخدمات الصرف الصحي ومكافحة الحشرات والآفات في دبي. المقالات والتفاصيل على الموقع الرسمي؛ تُؤكد الخدمة والموعد بعد مراجعة المنطقة ونوع العقار والحالة.
