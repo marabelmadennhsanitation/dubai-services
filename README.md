@@ -6,6 +6,13 @@
 
 دليل لخدمات الصرف الصحي ومكافحة الحشرات والآفات في دبي. المقالات والتفاصيل على الموقع الرسمي؛ تُؤكد الخدمة والموعد بعد مراجعة المنطقة ونوع العقار والحالة.
 
+## طلب خدمة
+
+- [نموذج طلب الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) · [نموذج مكافحة الحشرات](https://maribsanitation.wordpress.com/اتصل-بنا/#pest-request)
+- [واتساب مأرب المدينة](https://wa.me/971526480547) · الاتصال: **052 648 0547**
+
+اذكر الإمارة والحي ونوع المشكلة عند الطلب. يُستخدم هذا المستودع للدليل فقط. لا تنشر رقمك أو عنوان العقار أو الصور في قسم Issues العام. أرسل تفاصيل الطلب عبر النموذج أو واتساب، وشارك الصور عبر واتساب فقط.
+
 ## الخدمات الرئيسية
 
 - [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/dubai-drainage-services/)
@@ -18,6 +25,10 @@
 - [شفط البيارات](https://maribsanitation.wordpress.com/dubai-sewage-suction-service/)
 - [روائح المجاري](https://maribsanitation.wordpress.com/dubai-sewer-odor-treatment-service/)
 - [فحص بالكاميرا](https://maribsanitation.wordpress.com/dubai-drain-camera-inspection-service/)
+- [تنظيف خطوط الصرف بالضغط المائي](https://maribsanitation.wordpress.com/dubai-hydro-jet-cleaning-service/) · [دليل 16 منطقة في دبي](https://maribsanitation.wordpress.com/dubai-hydro-jetting-areas/)
+- [تنظيف غرف التفتيش والمناهيل](https://maribsanitation.wordpress.com/dubai-manhole-cleaning-service/)
+- [معاينة طفح الصرف داخل العقار](https://maribsanitation.wordpress.com/dubai-sewer-overflow-service/)
+- [الصيانة الوقائية لشبكات الصرف](https://maribsanitation.wordpress.com/dubai-drain-maintenance-service/)
 
 ## خدمات مكافحة الآفات الفرعية
 
@@ -32,6 +43,7 @@
 
 ## مقالات وأدلة الدعم
 
+- [رجوع مياه الغسالة من بالوعة الحمام: كيف تحدد مصدر الماء؟](https://maribsanitation.wordpress.com/2026/10/30/washing-machine-water-backs-up-bathroom-drain/#washer-path)
 - [رجوع مياه الصرف: شبكة العقار أم العامة؟](https://maribsanitation.wordpress.com/2026/11/02/private-property-drain-vs-public-sewer-backflow-reporting-uae-guide/)
 - [الفرق بين مصيدة الدهون وتنظيف الخط](https://maribsanitation.wordpress.com/2026/10/30/grease-trap-vs-drain-cleaning/)
 - [متى يفيد الفحص بالكاميرا؟](https://maribsanitation.wordpress.com/2026/10/30/when-cctv-drain-inspection-needed/)
@@ -56,10 +68,8 @@
 - [القوارض في دبي مارينا](https://maribsanitation.wordpress.com/rodent-control-dubai-marina-dubai/)
 - [القوارض في القوز](https://maribsanitation.wordpress.com/rodent-control-al-quoz-dubai/)
 
-## تواصل وطلب خدمة
+## روابط رسمية
 
-- [نموذج طلب الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) · [نموذج مكافحة الحشرات](https://maribsanitation.wordpress.com/اتصل-بنا/#pest-request)
-- [واتساب مأرب المدينة](https://wa.me/971526480547) · الاتصال: **052 648 0547**
 - [موقع مأرب المدينة](https://maribsanitation.wordpress.com/) · [ملف المؤسسة على GitHub](https://github.com/marabelmadennhsanitation/)
 
-اذكر الإمارة والحي ونوع المشكلة عند الطلب. لا تنشر رقمك أو عنوان العقار في قضايا GitHub؛ استخدم نموذج التواصل أو واتساب. تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
+تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
