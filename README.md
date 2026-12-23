@@ -73,3 +73,13 @@
 - [موقع مأرب المدينة](https://maribsanitation.wordpress.com/) · [ملف المؤسسة على GitHub](https://github.com/marabelmadennhsanitation/)
 
 تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
+
+
+## أدلة مصوّرة وتحديثات مأرب المدينة في دبي
+
+- [دليل مناطق الصرف الصحي في دبي](https://www.pinterest.com/pin/1121537113495217669/)
+- [معالجة روائح المجاري في دبي](https://www.pinterest.com/pin/1121537113495217742/)
+- [فحص النمل الأبيض في دبي](https://www.pinterest.com/pin/1121537113495212313/)
+- [Instagram الرسمي – @maraibalmadina](https://www.instagram.com/maraibalmadina/) · [جميع قنوات التواصل الرسمية](https://maribalmadinah.link/)
+
+البطاقات توعوية، والصور التوضيحية ليست توثيقًا لعمل ميداني منفذ. لطلب المعاينة استخدم النموذج المخصص أعلاه.
